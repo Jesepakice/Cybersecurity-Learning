@@ -7,7 +7,7 @@
 - Difficulté : Verte
 - Points : 5
 - Date de résolution : 
-- Outils utilisés :
+- Outils utilisés : Navigateur web, outils de développement (F12)
 
 ## 1. Objectif
 
@@ -15,7 +15,8 @@ Ce formulaire est désactivé et ne peut pas être utilisé. À vous de trouver 
 
 ## 2. Notions techniques
 
-- Inspection de la page web (Ctrl + Shift + I)
+- Inspection du code source de la page (Ctrl + Shift + I)
+- Attribut HTML "disabled"
 
 ## 3. Démarche
 
@@ -34,8 +35,12 @@ Comme il est possible de modifier le code source depuis une page web, le simple 
 
 ## 6. Mesures correctives
 
-Solutions permettant de prévenir cette vulnérabilité.
+- Vérifier les droits d'accès de l'utilisateur côté serveur.
+- Refuser toute requête non autorisée, indépendamment de l'état
+  du formulaire côté client.
 
 ## 7. Compétences acquises
 
-Exploitation des failles HTML d'une page web.
+- Exploitation des failles HTML d'une page web.
+- Utilisation des outils de développement du navigateur.
+
